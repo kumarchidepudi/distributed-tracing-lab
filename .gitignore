@@ -1,0 +1,11 @@
+# Build outputs
+**/target/
+
+# macOS and IDE files
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Local scratch files
+work/
